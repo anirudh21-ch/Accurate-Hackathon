@@ -1,0 +1,3 @@
+2025-09-19 12:22:59,447 - __main__ - INFO - Testing Streamlit logger - this should appear in streamlit_test.log
+2025-09-19 12:22:59,448 - __main__ - ERROR - This is a test error message
+2025-09-19 12:22:59,448 - __main__ - WARNING - This is a test warning message
