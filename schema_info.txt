@@ -1,0 +1,40 @@
+Database Schema:
+
+Table: search_status (Original: Search_status)
+  - Shape: 10 rows, 2 columns
+  - Primary Key: None
+  - Columns: Status_code, Status
+
+Table: search_table (Original: Search Table)
+  - Shape: 892 rows, 9 columns
+  - Primary Key: SearchId
+  - Columns: SearchId, package_req_id, subject_id, search_type_code, search_status, county_name, state_code, pkg_code, sub_status
+
+Table: search_type_table (Original: Search_Type Table)
+  - Shape: 51 rows, 3 columns
+  - Primary Key: None
+  - Columns: search_type_code, search_type, search_type_category
+
+Table: subject_table (Original: Subject Table)
+  - Shape: 114 rows, 7 columns
+  - Primary Key: subject_id
+  - Columns: subject_id, subject_name, subject_alias, subject_contact, subject_address1, subject_address2, sbj_city
+
+Table: company_table (Original: Company Table)
+  - Shape: 66 rows, 3 columns
+  - Primary Key: comp_id
+  - Columns: comp_id, comp_name, comp_code
+
+Table: package_table (Original: Package Table)
+  - Shape: 81 rows, 4 columns
+  - Primary Key: None
+  - Columns: package_code, package_name, package_price, comp_code
+
+Table: order_request_table (Original: Order_Request Table)
+  - Shape: 114 rows, 6 columns
+  - Primary Key: order_id
+  - Columns: order_id, order_packageId, order_SubjectID, order_CompanyCode, Order_status, Order_packcageCode
+
+Relationships:
+  - search_table.subject_id -> subject_table.subject_id
+  - order_request_table.order_SubjectID -> subject_table.subject_id
